@@ -1,16 +1,16 @@
 package com.example.controller;
 
 import com.example.entity.UserAshlesha;
-import com.example.service.userService;
+import com.example.service.UserService;
 import org.springframework.http.ResponseEntity;
 import org.springframework.web.bind.annotation.*;
 
 @RestController
 @RequestMapping("/users")
 public class userControllerAshlesha {
-    private final userService useService;
+    private final UserService useService;
 
-    public userControllerAshlesha(userService userService) {
+    public userControllerAshlesha(UserService userService) {
         this.useService = userService;
     }
 
